@@ -17,7 +17,7 @@ To create the jar directly with Maven:
 
 Other environments:
 
-* [Importing Synthetic to NetBeans](http://www.telmomenezes.com/projects/synthetic/importing-synthetic-to-netbeans/)
+* [Importing Synthetic to NetBeans](https://github.com/telmomenezes/synthetic/wiki/Importing-Synthetic-to-NetBeans)
 
 ## Step 3: execute from the command line
 
