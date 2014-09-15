@@ -1,5 +1,3 @@
-# Tutorial
-
 To get started with synthetic, we will show you how to create a network using a known generator and then re-discovering the generator from that network. Of course, you can apply synthetic directly to a real network you wish to analyse, in which case you would skip the initial steps.
 
 ## Defining a generator
