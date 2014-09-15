@@ -134,11 +134,19 @@ Optional parameters: `-undir`, `-sr`, `-bins`, `-runs`
 ## Commons parameters
 
 `-undir` The network is undirected.
+
 `-gens <n>` Number of stable generations before search stops (default is 1000)
+
 `-sr <n>` Sample ratio (default is 0.0006)
+
 `-bins <n>` Distribution bins (default is 100)
+
 `-tolerance <n>` Accepted fitness loss for shorter program (default is 0.1)
+
 `-runs <n>` Number of runs per program (default is 30)
+
 `-mean` Compute mean
+
 `-nodes <n>` Number of nodes (default is 1000)
+
 `-edges <n>` Number or edges (default is 10000)
