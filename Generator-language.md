@@ -50,3 +50,13 @@ The `<` and `==` functions have similar semantics. They apply the comparator to 
 ```
 
 If target in-degree is zero then return the target out-degree, else return the target id.
+
+Here's a more nested example, with comparators:
+
+```Scheme
+(< $targInDeg
+    (+ $targOutDeg $revDist)
+  $targOutDeg $targId)
+```
+
+And so on.
