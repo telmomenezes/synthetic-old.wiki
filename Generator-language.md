@@ -1,0 +1,27 @@
+Synthetic generators are expressed in a very simple Lisp-like language. In short, it uses S-Expressions (http://en.wikipedia.org/wiki/S-expression) and prefix notation. So, instead of writing `1 + 1`, you write `(+ 1 1)`. Of course, these expression can be nested into things like:
+
+```Scheme
+(example)
+```
+
+There are 3 types of atomic expressions:
+
+* Variables
+* Operators
+* Constant values
+
+## Variables
+
+Variables are pre-defined and all used to convey local information about origin and target nodes, during the generative process. They are:
+
+* `$origId`: Sequential id of the origin node
+* `$targId`: Sequential id of the target node
+* `$origInDeg`: In-degree of the origin node (directed networks only)
+* `$origOutDeg`: Out-degree of the origin node (directed networks only)
+* `$targInDeg`: In-degree of the target node (directed networks only)
+* `$targOutDeg`: Out-degree of the target node (directed networks only)
+* `$origDeg`: Degree of the origin node (undirected networks only)
+* `$targDeg`: Degree of the target node (undirected networks only)
+* `$dist`: Simple random-walk distance between nodes, ignores edge direction
+* `$dirDist`: Direct random-walk distance between nodes (directed networks only)
+* `$revDist`: Reverse random-walk distance between nodes, transverses edges in the reverse direction (directed networks only)
