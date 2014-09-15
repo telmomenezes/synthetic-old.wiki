@@ -60,3 +60,5 @@ Here's a more nested example, with comparators:
 ```
 
 And so on.
+
+Next: [Commands reference](Commands reference)
