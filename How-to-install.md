@@ -32,3 +32,5 @@ This should give you a list of available commands. An install script is provided
 This will make the `synt` command available from everywhere. This command executes the jar and passes it its parameters. For example:
 
 `$ synt help evo`
+
+Next: [Tutorial](Tutorial)
