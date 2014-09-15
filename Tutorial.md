@@ -30,8 +30,10 @@ Metrics for each generation of evolutionary search will be output to `stdout`, a
 
 Of course, this is not guaranteed to happen. We are dealing with stochastic processes, after all. Some times a correct solution will be found, but it will contain unnecessary code. For example:
 
-`(== 7.0 
- (MAX $origId 5.0) 0.49489811074561507 $targInDeg)`
+```Clojure
+(== 7.0 
+ (MAX $origId 5.0) 0.49489811074561507 $targInDeg)
+```
 
 In this case, notice that the max value between $origId and 5 can never be equal to 7, so the expression will always evaluate to $targInDeg. We refer to this type of unnecessary complexity as bloat. There is evolutionary pressure against bloat, so if you monitor the contents of `evo/bestprog.txt` during the evolutionary process, you will probably be able to observe bloated solutions forming and then being simplified.
 
