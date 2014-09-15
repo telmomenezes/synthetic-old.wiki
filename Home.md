@@ -2,3 +2,4 @@
 * [Tutorial](Tutorial)
 * [Network file formats](Network file formats)
 * [Generator language](Generator language)
+* [Commands reference](Commands reference)
