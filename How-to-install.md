@@ -1,5 +1,3 @@
-# How to install
-
 Synthetic is currently distributed in source code. It was developed in Java, so it should be easy to compile and use in a variety of machines and operating systems. It comes with a Maven project, which can be used directly or imported to your favourite IDE.
 
 ## Step 1: download the source code
