@@ -24,4 +24,15 @@ Now we can try to reverse-engineer the generator we previously defined. Create a
 
 `$ synt evo -inet pa.txt -odir evo`
 
-Metrics for each generation of evolutionary search will be output to `stdout`, and the process will stop after 1000 generations without improvement. You should be able to observe a gradual decrease in fitness, meaning that the generated network is becoming more similar to the target. The best generator found so far will be stored at `evo/bestprog.txt`.
+Metrics for each generation of evolutionary search will be output to `stdout`, and the process will stop after 1000 generations without improvement. You should be able to observe a gradual decrease in fitness, meaning that the generated network is becoming more similar to the target. The best generator found so far will be stored at `evo/bestprog.txt`. Most of the times, by the time the process ends the best generator will be the original:
+
+`$targInDeg`
+
+Of course, this is not guaranteed to happen. We are dealing with stochastic processes, after all. Some times a correct solution will be found, but it will contain unnecessary code. For example:
+
+`(== 7.0 
+ (MAX $origId 5.0) 0.49489811074561507 $targInDeg)`
+
+In this case, notice that the max value between $origId and 5 can never be equal to 7, so the expression will always evaluate to $targInDeg. We refer to this type of unnecessary complexity as bloat. There is evolutionary pressure against bloat, so if you monitor the contents of `evo/bestprog.txt` during the evolutionary process, you will probably be able to observe bloated solutions forming and then being simplified.
+
+With real networks leading to more complex networks, it becomes more likely that the process does not succeed in completely getting rid of bloat. In this case, some manual simplification may be necessary.
