@@ -42,3 +42,5 @@ Of course, this is not guaranteed to happen. We are dealing with stochastic proc
 In this case, notice that the max value between $origId and 5 can never be equal to 7, so the expression will always evaluate to $targInDeg. We refer to this type of unnecessary complexity as bloat. There is evolutionary pressure against bloat, so if you monitor the contents of `evo/bestprog.txt` during the evolutionary process, you will probably be able to observe bloated solutions forming and then being simplified.
 
 With real networks leading to more complex networks, it becomes more likely that the process does not succeed in completely getting rid of bloat. In this case, some manual simplification may be necessary.
+
+Next: [Network file formats](Network file formats)
