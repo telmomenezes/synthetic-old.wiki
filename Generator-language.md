@@ -1,8 +1,11 @@
 Synthetic generators are expressed in a very simple Lisp-like language. In short, it uses S-Expressions (http://en.wikipedia.org/wiki/S-expression) and prefix notation. So, instead of writing `1 + 1`, you write `(+ 1 1)`. Of course, these expression can be nested into things like:
 
 ```Scheme
-(example)
+(> $origOutDeg 8.0 
+ (AFF $targInDeg 0.0 5.0) $targInDeg)
 ```
+
+All values are treated as floating point.
 
 There are 3 types of atomic expressions:
 
@@ -37,3 +40,13 @@ Variables are pre-defined and all used to convey local information about origin 
 ```Scheme
 (< $targInDeg 3 $targOutDeg $targId)
 ```
+
+If target in-degree is less than 3 then return the target out-degree, else return the target id.
+
+The `<` and `==` functions have similar semantics. They apply the comparator to the first and second parameters and then return the third parameter if the comparison is true, or the fourth parameter otherwise. The `ZER` comparator function has one less parameter and works like this:
+
+```Scheme
+(ZER $targInDeg $targOutDeg $targId)
+```
+
+If target in-degree is zero then return the target out-degree, else return the target id.
