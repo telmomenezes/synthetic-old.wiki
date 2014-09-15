@@ -7,7 +7,7 @@ Synthetic generators are expressed in a very simple Lisp-like language. In short
 There are 3 types of atomic expressions:
 
 * Variables
-* Operators
+* Functions
 * Constant values
 
 ## Variables
@@ -25,3 +25,15 @@ Variables are pre-defined and all used to convey local information about origin 
 * `$dist`: Simple random-walk distance between nodes, ignores edge direction
 * `$dirDist`: Direct random-walk distance between nodes (directed networks only)
 * `$revDist`: Reverse random-walk distance between nodes, transverses edges in the reverse direction (directed networks only)
+
+## Functions
+
+* **Basic arithmetic functions:** `+`, `-`, `*`, `/`, `EXP`, `LOG`, `ABS`, `^`
+* **Comparison:** `==`, `>`, `<`, `ZER`
+* **Affinity:** `AFF`
+
+## Examples
+
+```Scheme
+(< $targInDeg 3 $targOutDeg $targId)
+```
