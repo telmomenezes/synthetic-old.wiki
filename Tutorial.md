@@ -30,7 +30,7 @@ Metrics for each generation of evolutionary search will be output to `stdout`, a
 
 Of course, this is not guaranteed to happen. We are dealing with stochastic processes, after all. Some times a correct solution will be found, but it will contain unnecessary code. For example:
 
-```Clojure
+```Common Lisp
 (== 7.0 
  (MAX $origId 5.0) 0.49489811074561507 $targInDeg)
 ```
