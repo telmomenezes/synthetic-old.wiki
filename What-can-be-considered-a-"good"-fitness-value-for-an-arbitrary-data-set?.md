@@ -14,6 +14,6 @@ Now, consider the case where the target network is in fact random. Then you cann
 
 ## Empirical assessment
 
-What you can do is look at the absolute values of the metrics that go with a certain fitness value and judge for yourself. These values are output to auxiliary files in the target directory. In our paper, you can see and example of such an assessment in fig. 3.
+What you can do is look at the absolute values of the metrics that go with a certain fitness value and judge for yourself. These values are output to auxiliary files in the target directory. [In our paper](http://www.nature.com/srep/2014/140905/srep06284/full/srep06284.html), you can see and example of such an assessment in fig. 3.
 
 Now, more broadly, the idea is that the evolutionary effort is a validation in itself. So you can look at the full interpretation of the results as: the best generator that could be found for a certain amount of evolutionary effort. In the paper, we give several examples of what to expect for a reasonable evolutionary effort (30 runs up to 10K stable generations). Then you can draw empirical conclusions by comparison. If you do 30 runs up to 10K stable generators and always find the generator of the random network, then you have some empirical evidence that the target network is probably a random network.
