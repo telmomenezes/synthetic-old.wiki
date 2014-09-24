@@ -3,4 +3,4 @@
 * [Network file formats](Network file formats)
 * [Generator language](Generator language)
 * [Commands reference](Commands reference)
-* [What-can-be-considered-a-"good"-fitness-value-for-an-arbitrary-data-set%3F](What can be considered a "good" fitness value for an arbitrary data set?)
+* [What can be considered a "good" fitness value for an arbitrary data set?](What-can-be-considered-a-"good"-fitness-value-for-an-arbitrary-data-set%3F)
